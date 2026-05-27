@@ -1,7 +1,5 @@
 # AI-Powered Kubernetes GitOps Remediation Agent
 
-Test Addition
-
 A safety-first Python agent that detects unhealthy Kubernetes pods, gathers diagnostics, asks an LLM for one remediation recommendation, and proposes changes via GitHub Pull Request only.
 
 ## Safety Model
